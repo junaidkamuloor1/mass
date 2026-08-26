@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tickets</title>
+
+    <link rel="stylesheet" href="../css/tickets.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <nav class="header">
+
+            <a href="#" class="logo">MASS</a>
+
+            <div class="menu">
+                <a href="../index.html#now-showing" class="menu-link">FILMS</a>
+                <a href="showtimes.html" class="menu-link">SHOWTIMES</a>
+                <a href="#" class="menu-link active">TICKETS</a>
+            </div>
+
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a href="#" class="sign-in">SIGN IN</a>
+
+        </nav>
+    </div>
+</header>
+
+<div class="page-head">
+    <span class="section-label">YOUR BOOKINGS</span>
+    <h1>your tickets.</h1>
+    <button id="clearAllBtn" class="clear-all-link" onclick="removeAllTickets()">CANCEL ALL</button>
+</div>
+
+<section class="tickets-section">
+    <div class="ticket-list" id="ticketList"></div>
+</section>
+
+<div id="confirmOverlay" class="confirm-overlay">
+    <div class="confirm-box">
+        <span class="section-label">HEADS UP</span>
+        <h3>Cancel all tickets?</h3>
+        <p>This will remove all your bookings. This can't be undone.</p>
+        <div class="confirm-actions">
+            <button class="confirm-cancel" onclick="closeConfirm()">KEEP THEM</button>
+            <button class="confirm-delete" onclick="confirmDeleteAll()">CANCEL ALL</button>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-main">
+            <div class="footer-brand">
+                <span>MASS</span>
+                <p>Films make your life better.</p>
+            </div>
+
+            <div class="footer-nav">
+                <a href="../index.html#now-showing">FILMS</a>
+                <a href="showtimes.html">SHOWTIMES</a>
+                <a href="tickets.html">TICKETS</a>
+            </div>
+        </div>
+
+        <div class="footer-line"></div>
+
+        <div class="footer-bottom">
+            <span>© 2026 MASS</span>
+            <span>MADE FOR THE LOVE OF CINEMA</span>
+        </div>
+
+    </div>
+</footer>
+
+<script src="../js/tickets.js"></script>
+
+
+</body>
+</html>
